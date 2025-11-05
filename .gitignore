@@ -1,0 +1,12 @@
+.Rhistory
+.Rproj.user/
+.RData
+.Ruserdata
+.DS_Store
+
+# knitr cache
+*_cache/
+cache/
+
+# HTML notebook artifacts
+*.nb.html
